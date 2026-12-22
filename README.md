@@ -6,7 +6,9 @@
 **Вариант:** 15 — Мини-магазин с корзиной.
 
 **Репозиторий:** https://github.com/Dobidibu/Dobidibu-lab11
+
 **Сайт:** https://t3h39x9hmuxgecoa24lbej9k.fra.prisma.build/?utm_source=chatgpt.com
+
 **Проверка базы:** https://t3h39x9hmuxgecoa24lbej9k.fra.prisma.build/api/health?utm_source=chatgpt.com
 
 ## Описание
