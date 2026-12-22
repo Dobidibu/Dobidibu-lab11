@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ee">
+  <meta name="description" content="ДомУют — товары для дома, которые помогают создать пространство для жизни.">
+  <title>ДомУют — товары для дома</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Главная навигация">
+      <a class="brand" href="#home" aria-label="ДомУют — главная">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 14.5 16 4l12 10.5V28H5V14.5Z"/><path d="M12 28V18h8v10M11 12h.01M21 12h.01"/></svg></span>
+        <span class="brand-copy"><strong>ДомУют</strong><small>товары для дома</small></span>
+      </a>
+      <div class="side-label">Магазин</div>
+      <nav class="side-nav">
+        <a class="nav-link active" href="#home" data-view="all"><span class="nav-icon">⌂</span>Главная</a>
+        <a class="nav-link" href="#catalog" data-view="all"><span class="nav-icon">▦</span>Каталог</a>
+        <a class="nav-link" href="#cartPanel" data-action="scroll-cart"><span class="nav-icon nav-cart-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg></span>Корзина <span id="sidebarCartCount" class="nav-count">3</span></a>
+        <a class="nav-link" href="#catalog" data-view="favorites"><span class="nav-icon">♡</span>Избранное</a>
+        <button class="nav-link nav-button" type="button" data-action="orders"><span class="nav-icon">▤</span>Мои заказы</button>
+      </nav>
+      <div class="side-label side-label-spaced">Покупателям</div>
+      <nav class="side-nav">
+        <a class="nav-link" href="#about"><span class="nav-icon">✳</span>О магазине</a>
+        <a class="nav-link" href="#footer"><span class="nav-icon">☏</span>Контакты</a>
+      </nav>
+      <div class="sidebar-note">
+        <span class="note-icon">✦</span>
+        <strong>Маленькие детали — большой уют</strong>
+        <p>Подбираем вещи, которые делают дом теплее.</p>
+      </div>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span id="connectionStatus">Проверяем соединение</span></div>
+    </aside>
+
+    <div class="main-shell" id="home">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Открыть меню">☰</button>
+        <div class="breadcrumb-line"><span>Магазин</span><span class="crumb-sep">/</span><strong id="currentCrumb">Главная</strong></div>
+        <div class="topbar-actions">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Найти что-то уютное..." autocomplete="off">
+            <kbd>⌘ K</kbd>
+          </label>
+          <button class="icon-button" type="button" data-view="favorites" aria-label="Избранное"><span>♡</span><i id="favoriteCount">0</i></button>
+          <button class="profile-button" type="button" data-action="profile"><span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.7-3.3 3.1-5 7-5s6.3 1.7 7 5"/></svg></span><span class="profile-copy"><strong>Покупатель</strong><small>Личный кабинет</small></span><span class="chevron">⌄</span></button>
+        </div>
+      </header>
+
+      <main class="page-content">
+        <div id="demoNotice" class="demo-notice" hidden><span>Демо-режим</span> Корзину можно посмотреть в демонстрационном режиме. Оформление заказов станет доступно после настройки магазина.</div>
+        <section class="hero-section" aria-labelledby="heroTitle">
+          <div class="hero-content">
+            <span class="eyebrow"><span class="eyebrow-line"></span>КОЛЛЕКЦИЯ ДЛЯ ДОМА</span>
+            <h1 id="heroTitle">Пространство,<br><em>в котором хорошо.</em></h1>
+            <p>Вещи с характером, естественные материалы и детали, к которым хочется возвращаться каждый день.</p>
+            <a class="primary-button hero-button" href="#catalog">Перейти в каталог <span>↗</span></a>
+            <div class="hero-caption"><span class="hero-caption-dot"></span>Новая подборка · 2026</div>
+          </div>
+          <div class="hero-image-wrap"><img src="/images/hero-home.jpg" alt="Уютный домашний интерьер с пледом, свечой и растением"></div>
+          <div class="hero-index">01 <span>/</span> 03</div>
+        </section>
+
+        <section class="benefits" aria-label="Преимущества магазина">
+          <div class="benefit"><span class="benefit-icon">↗</span><div><strong>Бережная доставка</strong><small>от 2 дней по России</small></div></div>
+          <div class="benefit"><span class="benefit-icon">◇</span><div><strong>Проверенное качество</strong><small>отбираем каждую вещь</small></div></div>
+          <div class="benefit"><span class="benefit-icon">▱</span><div><strong>Удобная оплата</strong><small>онлайн или при получении</small></div></div>
+          <div class="benefit"><span class="benefit-icon">⟲</span><div><strong>Лёгкий возврат</strong><small>в течение 14 дней</small></div></div>
+        </section>
+
+        <section class="shop-workspace" id="catalog">
+          <div class="catalog-column">
+            <div class="section-heading">
+              <div><span class="section-kicker">ПОДБОРКА ДЛЯ ВАС</span><h2 id="catalogTitle">Популярные товары</h2><p id="catalogSubtitle">Любимые вещи для тёплого и спокойного дома.</p></div>
+              <div class="catalog-controls"><span id="productCount" class="result-count">9 товаров</span><label class="sort-select"><span>Сначала</span><select id="sortSelect" aria-label="Сортировка"><option value="popular">Популярные</option><option value="price-asc">Сначала дешевле</option><option value="price-desc">Сначала дороже</option><option value="name">По названию</option></select></label></div>
+            </div>
+            <div class="category-row" id="categoryList" aria-label="Категории товаров">
+              <button class="category-chip active" data-category="all">Все товары <span>09</span></button>
+              <button class="category-chip" data-category="1">Освещение</button>
+              <button class="category-chip" data-category="2">Декор</button>
+              <button class="category-chip" data-category="3">Текстиль</button>
+              <button class="category-chip" data-category="4">Хранение</button>
+              <button class="category-chip" data-category="5">Кухня</button>
+            </div>
+            <div class="product-grid" id="productGrid" aria-live="polite"></div>
+            <div id="emptyProducts" class="empty-state" hidden><span>⌕</span><strong>Пока ничего не нашлось</strong><p>Попробуйте изменить запрос или выбрать другую категорию.</p><button class="text-button" data-action="reset-filters">Сбросить фильтры</button></div>
+            <div class="catalog-footnote"><span class="footnote-star">✳</span><span>Каждая вещь выбрана с вниманием к материалам, форме и деталям.</span><a href="#about">Наш подход ↗</a></div>
+          </div>
+
+          <aside class="cart-panel" id="cartPanel" aria-labelledby="cartTitle">
+            <div class="cart-heading"><div><span class="section-kicker">ВАШ ВЫБОР</span><h2 id="cartTitle">Корзина <span id="cartBadge">03</span></h2></div><button class="cart-more" id="clearCartButton" type="button" aria-label="Очистить корзину" title="Очистить корзину">•••</button></div>
+            <div class="cart-progress-wrap"><div class="cart-progress-copy"><span id="shippingMessage">До бесплатной доставки осталось</span><strong id="shippingRemaining">5 000 ₽</strong></div><div class="progress-track"><span id="shippingProgress"></span></div></div>
+            <div class="cart-items" id="cartItems"></div>
+            <div class="cart-empty" id="cartEmpty" hidden><span class="cart-empty-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg></span><strong>Корзина пока пуста</strong><p>Добавьте товары, которые понравились.</p><a href="#catalog">Перейти к покупкам ↗</a></div>
+            <div class="cart-summary" id="cartSummary">
+              <div class="summary-line"><span>Товары</span><strong id="cartSubtotal">0 ₽</strong></div>
+              <div class="summary-line"><span>Доставка</span><strong id="cartShipping">—</strong></div>
+              <div class="summary-total"><span>Итого</span><strong id="cartTotal">0 ₽</strong></div>
+              <button class="checkout-button" id="checkoutButton" type="button">Оформить заказ <span>↗</span></button>
+              <p class="cart-legal">Нажимая кнопку, вы соглашаетесь с условиями покупки.</p>
+            </div>
+          </aside>
+        </section>
+
+        <section class="about-strip" id="about">
+          <div class="about-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M7 22 24 8l17 14v18H7V22Z"/><path d="M19 40V27h10v13M17 18h.01M31 18h.01"/></svg></div>
+          <div class="about-copy"><span class="section-kicker">ДОМ НАЧИНАЕТСЯ С ДЕТАЛЕЙ</span><h2>Покупки, которые остаются надолго.</h2><p>«ДомУют» — небольшой магазин вещей для повседневной жизни. Мы выбираем функциональные предметы, спокойные оттенки и приятные материалы, чтобы вам было легко собрать своё пространство.</p></div>
+          <div class="about-stat"><strong>09</strong><span>товаров<br>в подборке</span></div>
+          <div class="about-stat"><strong>14</strong><span>дней на<br>возврат</span></div>
+        </section>
+
+
+      </main>
+
+      <footer class="footer" id="footer"><a class="footer-brand" href="#home">ДомУют<span>®</span></a><span>Вещи для дома с вниманием к деталям.</span><span>© 2026 ДомУют. Все права защищены.</span><a href="#home">Наверх ↑</a></footer>
+    </div>
+  </div>
+
+  <dialog class="product-dialog" id="productDialog"><button class="dialog-close" type="button" data-close="productDialog" aria-label="Закрыть">×</button><div id="productDialogContent"></div></dialog>
+
+  <dialog class="checkout-dialog" id="checkoutDialog">
+    <button class="dialog-close" type="button" data-close="checkoutDialog" aria-label="Закрыть">×</button>
+    <div class="dialog-heading"><span class="section-kicker">ПОСЛЕДНИЙ ШАГ</span><h2>Оформление заказа</h2><p>Оставьте контактные данные — мы подготовим ваш заказ.</p></div>
+    <form id="checkoutForm" class="checkout-form">
+      <label>Ваше имя<input name="customerName" required minlength="2" maxlength="160" placeholder="Например, Анна Иванова"></label>
+      <div class="form-two"><label>E-mail<input name="customerEmail" type="email" required placeholder="mail@example.com"></label><label>Телефон<input name="customerPhone" required placeholder="+7 900 000-00-00"></label></div>
+      <label>Адрес доставки<textarea name="address" rows="3" required placeholder="Город, улица, дом, квартира"></textarea></label>
+      <div class="checkout-dialog-total"><span>К оплате</span><strong id="checkoutTotal">0 ₽</strong></div>
+      <button class="checkout-button" type="submit">Подтвердить заказ <span>↗</span></button>
+      <p class="form-note" id="checkoutNote">Стоимость заказа будет рассчитана сервером.</p>
+    </form>
+  </dialog>
+
+  <dialog class="orders-dialog" id="ordersDialog"><button class="dialog-close" type="button" data-close="ordersDialog" aria-label="Закрыть">×</button><div class="dialog-heading"><span class="section-kicker">ВАШИ ПОКУПКИ</span><h2>История заказов</h2></div><div id="ordersContent" class="orders-content"><p>Загрузка...</p></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"><span class="toast-check">✓</span><span id="toastText">Готово</span></div>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
